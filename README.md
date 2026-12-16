@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Vinay Pandey</h1>
-<h3 align="center">Aspiring Data Analyst From India | B.Com Student at IGNOU</h3>
+<h3 align="center"> Data Analyst From India | B.Com Student at IGNOU</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=vinaypandeytech&label=Profile%20views&color=0e75b6&style=flat" alt="vinaypandeytech" /> </p>
 
@@ -7,13 +7,13 @@
 
 - 🔭 I’m currently working on **Data Analytics & Hands on Python/SQL Projects**
 
-- 🌱 I’m currently learning **NumPy ,Pandas ,Excel and Power BI**
+- 🌱 my currently focus areas **NumPy , Pandas , Excel and Power BI**
 
 - 👯 I’m looking to collaborate on **Data Analysis & Data Visualization Projects**
 
-- 🤝 I’m looking for help with **Real World Datasets ,Power BI Dashboards and Analytics workflows**
+- 🤝 I’m looking data analytics projects with **Real World Datasets , Power BI Dashboards and Analytics workflows**
 
-- 💬 Ask me about **Python ,SQL And Data Analytics Basics**
+- 💬 Ask me about **Python , SQL And Data Analytics Basics**
 
 - 📫 How to reach me **vinay.pandey818000@gmail.com**
 
